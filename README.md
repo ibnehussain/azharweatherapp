@@ -24,3 +24,10 @@ A responsive weather dashboard application built with Python (Flask) and vanilla
    ```
    http://127.0.0.1:5000/
    ```
+
+## Running Tests
+
+```bash
+pip install pytest
+python -m pytest tests
+```
