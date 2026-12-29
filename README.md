@@ -31,3 +31,7 @@ A responsive weather dashboard application built with Python (Flask) and vanilla
 pip install pytest
 python -m pytest tests
 ```
+
+## License
+
+Released under the [MIT License](LICENSE.md).
